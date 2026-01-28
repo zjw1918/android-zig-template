@@ -1,0 +1,9 @@
+# Dynamic libc configuration for Android
+# This file is used as a template; the build script will override these values per architecture.
+# The paths here are placeholders.
+include_dir=
+sys_include_dir=
+crt_dir=
+msvc_lib_dir=
+kernel32_lib_dir=
+gcc_dir=
